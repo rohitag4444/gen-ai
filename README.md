@@ -1,3 +1,5 @@
+# RAG PIPELINE
+
 ```mermaid
 flowchart LR
     A[Documents / PDFs] --> B[Document Loader]
