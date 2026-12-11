@@ -1,7 +1,7 @@
-# RAG PIPELINE
+#RAG (Retrieval-Augmented Generation)
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Documents / PDFs] --> B[Document Loader]
     B --> C[Text Splitter / Chunks]
     C --> D[Embedding Model]
