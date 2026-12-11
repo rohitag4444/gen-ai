@@ -1,16 +1,16 @@
-#RAG (Retrieval-Augmented Generation)
+Foundation Models: User vs Builder Perspective
 
 ```mermaid
 flowchart TD
-    A[Documents / PDFs] --> B[Document Loader]
-    B --> C[Text Splitter / Chunks]
-    C --> D[Embedding Model]
-    D --> E[(Vector Store)]
+    FM{Foundation Models} --> UP[User Perspective]
+    FM --> BP[Builder Perspective]
 
-    Q[User Query] --> D2[Query Embedding]
-    D2 --> R[Retriever / Similarity Search]
-    E --> R
-    R --> P[Prompt + Retrieved Context]
-    Q --> P
-    P --> L[LLM / Chat Model]
-    L --> O[Final Response]
+    UP --> U1[Building Basic LLM Apps]
+    UP --> U2[Prompt Engineering]
+    UP --> U3[RAG & Agents]
+    UP --> U4[LangChain / Hugging Face / Ollama]
+
+    BP --> B1[Fine-Tuning]
+    BP --> B2[LLMOps & Miscellaneous]
+```
+Explanation: Application developers (User Perspective) APIs, Prompt Engineering, RAG, aur Agents ka use karke apps banate hain, jabki model builders Fine-Tuning aur LLMOps par kaam karte hain.
